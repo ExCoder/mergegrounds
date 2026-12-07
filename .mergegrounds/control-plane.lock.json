@@ -162,7 +162,7 @@
     },
     "README.md": {
       "mode": "100644",
-      "sha256": "8a3668d511162593dceab852700e1276ba431a34b630c844432c9c7f1a5bba2a"
+      "sha256": "baa18dc7482f33bf54baceaa136f9598a0717901d2bbe0f5e50a11bf1e68cd8b"
     },
     "SECURITY.md": {
       "mode": "100644",
@@ -281,7 +281,7 @@
       "sha256": "e8b7ed1d367d6179ba5cc50f7560071ddb6944760dfb3db17fc12129db5c13dc"
     }
   },
-  "generated_at": "2026-09-06T10:58:07Z",
-  "git_commit": "9e9fe373cbfaeeeb6223d21c79d6655bafd1ab40",
+  "generated_at": "2026-12-07T15:45:22Z",
+  "git_commit": "0d8b99abf6f2dd3c4ceed7e29cd0727b2feb9b47",
   "schema_version": 2
 }
