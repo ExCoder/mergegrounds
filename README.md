@@ -7,6 +7,8 @@ MergeGrounds is a Codex skill and GitHub-ready starter for teams that treat
 AI-assisted code as untrusted until independent engineering evidence admits the
 exact revision.
 
+[Try the 90-second demo](#90-second-proof) · [Install MergeGrounds](#use-the-codex-skill)
+
 Project website: [mergegrounds.chawax.chatgpt.site](https://mergegrounds.chawax.chatgpt.site) · Source: [github.com/ExCoder/mergegrounds](https://github.com/ExCoder/mergegrounds)
 
 Version target: `v1.0.0`. Before installing, require the public
@@ -42,6 +44,8 @@ The demo makes one narrow behavior reproducible: exact, complete evidence is
 admitted, while stale, wrong-revision, incomplete, survived-mutant, and missing
 evidence is denied. It is an educational model, not a production verifier or a
 claim that admitted code is safe.
+
+If the demo helps your team, consider starring this repository on GitHub.
 
 After the core `v1.0.0` release above verifies, preview its bootstrap plan
 against a repository without changing that repository:
